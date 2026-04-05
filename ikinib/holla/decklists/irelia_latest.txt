@@ -1,0 +1,40 @@
+Legend:
+1 Irelia, Blade Dancer
+
+Champion:
+1 Irelia, Fervent
+
+MainDeck:
+2 Boots of Swiftness
+3 Charm
+3 Defiant Dance
+2 Defy
+3 Discipline
+1 Draven, Audacious
+3 En Garde
+3 Fight or Flight
+3 Guardian Angel
+1 Irelia, Fervent
+2 Lonely Poro
+3 Not So Fast
+2 Ride the Wind
+3 Sneaky Deckhand
+1 Stacked Deck
+3 Stellacorn Herder
+1 The Syren
+
+Battlefields:
+1 Obelisk of Power
+1 Sunken Temple
+1 The Dreaming Tree
+
+Rune Pool:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+2 Adaptatron
+1 Defy
+1 Flash
+2 Hard Bargain
+2 Rebuke

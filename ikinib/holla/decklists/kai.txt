@@ -1,0 +1,39 @@
+Legend:
+1 Kai'sa, Daughter of the Void
+
+Champion:
+1 Kai'Sa, Survivor
+
+MainDeck:
+3 Hextech Ray
+3 Falling Star
+3 Lecturing Yordle
+3 Stupefy
+3 Watchful Sentry
+3 Singularity
+3 Thousand-Tailed Watcher
+3 Piercing Light
+3 Plundering Poro
+2 Legion Rearguard
+2 Retreat
+2 Time Warp
+1 Smoke Screen
+1 Progress Day
+1 Icathian Rain
+1 Ferrous Forerunner
+2 Kai'Sa, Survivor
+
+Battlefields:
+1 Obelisk of Power
+1 Reaver's Row
+1 Void Gate
+
+Rune Pool:
+7 Fury Rune
+5 Mind Rune
+
+Sideboard:
+2 Thermo Beam
+2 Unchecked Power
+2 Angle Shot
+2 Ferrous Forerunner

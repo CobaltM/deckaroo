@@ -1,0 +1,41 @@
+Legend:
+1 Jax, Grandmaster at Arms
+
+Champion:
+1 Jax, Unmatched
+
+MainDeck:
+2 Clockwork Keeper
+3 Lucian, Merciless
+2 First Mate
+2 Defy
+2 Not So Fast
+2 Counter Strike
+2 Aphelios, Exalted
+2 Akshan, Mischievous
+3 Stellacorn Herder
+2 Charm
+3 Challenge
+2 Discipline
+3 Brutalizer
+3 Guardian Angel
+3 Warmog's Armor
+1 Ruin Runner
+1 Punch First
+1 Sabotage
+
+Battlefields:
+1 The Dreaming Tree
+1 Sunken Temple
+1 Monastery of Hirana
+
+Rune Pool:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+2 Wind Wall
+1 Ruin Runner
+1 Defy
+2 Zhonya's Hourglass
+2 Cannon Barrage

@@ -1,0 +1,44 @@
+Legend:
+1 Ezreal, Prodigal Explorer
+
+Champion:
+1 Ezreal, Prodigy
+
+MainDeck:
+2 Arcane Shift
+2 Bellows Breath
+3 Called Shot
+1 Ezreal, Prodigy
+2 Fizz, Trickster
+1 Frigid Touch
+1 Hard Bargain
+1 Mindsplitter
+1 Morbid Return
+3 Ravenbloom Student
+2 Rebuke
+2 Rhasa the Sunderer
+3 Seal of Discord
+1 Singularity
+1 Smoke Screen
+3 Stacked Deck
+3 Stupefy
+1 Thousand-Tailed Watcher
+3 Vex, Cheerless
+3 Wages of Pain
+
+Battlefields:
+1 Obelisk of Power
+1 Sigil of the Storm
+1 Void Gate
+
+Rune Pool:
+7 Chaos Rune
+5 Mind Rune
+
+Sideboard:
+1 Downwell
+1 Dr. Mundo, Expert
+1 Factory Recall
+3 Pickpocket
+1 Rebuke
+1 Rocket Barrage
